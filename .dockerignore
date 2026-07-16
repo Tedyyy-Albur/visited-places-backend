@@ -1,0 +1,7 @@
+target
+.idea
+.git
+.gitignore
+AGENTS-JAVA.md
+docker-compose.yml
+Dockerfile
